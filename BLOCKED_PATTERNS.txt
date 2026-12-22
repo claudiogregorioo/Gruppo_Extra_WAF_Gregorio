@@ -1,0 +1,6 @@
+<script.*?>
+javascript:
+(\bunion\b.*\bselect\b)
+('|\"|\b)\s*or\s+1\s*=\s*1
+\.\./
+sqlmap

@@ -1,0 +1,5 @@
+Timestamp,IP,Method,URL,Params,Blocked Pattern
+2026-12-22 10:01:30.747,127.0.0.1,GET,http://127.0.0.1:5000/search?q=1'+OR+1%3D1,URL=/search?q=1%27+OR+1%3D1,"('|\""|\b)\s*or\s+1\s*=\s*1"
+2026-12-22 10:01:48.014,127.0.0.1,GET,http://127.0.0.1:5000/search?q=1'+OR+1%3D1,URL=/search?q=1%27+OR+1%3D1,"('|\""|\b)\s*or\s+1\s*=\s*1"
+2026-12-22 10:02:35.698,127.0.0.1,GET,http://127.0.0.1:5000/search?q=../../etc/passwd,URL=/search?q=..%2F..%2Fetc%2Fpasswd,\.\./
+2026-12-22 10:03:12.588,127.0.0.1,POST,http://127.0.0.1:5000/login,username=admin UNION SELECT * FROM users,(\bunion\b.*\bselect\b)
